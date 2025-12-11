@@ -2,12 +2,6 @@
 
 # GreatFrontEnd Projects Challenge - Blog Card
 
-Welcome to the GreatFrontEnd Projects platform! Join our [Discord server](https://www.greatfrontend.com/community) and get support from our community ranging from new developers to senior engineers from big tech companies!
-
-This is a starter template for your challenge.
-
-## Getting started
-
 ### Overview
 
 A responsive, accessible blog/card component built with HTML, Tailwind CSS, and a small SVG icon. This repository contains the completed challenge implementation for "Top 5 Living Room Inspirations".
@@ -22,9 +16,7 @@ A responsive, accessible blog/card component built with HTML, Tailwind CSS, and 
 - Tailwind CSS v3 (CDN)
 - Noto Sans font family
 
-### Starte Project code
-
-This starter template consists of the following files and directories:
+### Project Structure
 
 ```bash
 ├── README.md
